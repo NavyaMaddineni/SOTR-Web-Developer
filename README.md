@@ -26,8 +26,6 @@ npm run dev
 Open the URL printed by Vite (usually http://localhost:5173) in your browser.
 
 Notes
-- This project uses local mock data for simplicity. Replace the mock data fetch in `src/App.jsx` with real API calls (Axios) when you have an endpoint.
-- Implemented with functional React components, MUI for UI, and Recharts for charts.
 
 FRED integration
 - To enable live FRED data, obtain a free API key at https://fred.stlouisfed.org/docs/api/fred/
